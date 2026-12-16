@@ -1,0 +1,6 @@
+# Публикуем только перечисленные файлы. Данные, ответы, модели и локальные окружения не входят в репозиторий.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/Avito_price_extraction_submission.ipynb
